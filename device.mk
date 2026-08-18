@@ -502,3 +502,6 @@ $(call inherit-product-if-exists, vendor/google/GoogleCamera/config.mk)
 
 # Inherit DolbyAtmos
 $(call inherit-product-if-exists, hardware/dolby/aidl-dolby.mk)
+
+# Inherit MotCamera5
+$(call inherit-product-if-exists, hardware/motcamera5/device.mk)
