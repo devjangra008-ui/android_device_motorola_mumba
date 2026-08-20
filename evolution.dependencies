@@ -6,18 +6,6 @@
     "branch": "lineage-23.2"
   },
   {
-    "repository": "motorola-sm6435/android_vendor_google_GoogleCamera",
-    "target_path": "vendor/google/GoogleCamera",
-    "remote"      : "github-non-los",
-    "branch": "master"
-  },
-  {
-    "repository": "motorola-sm6435/android_hardware_MotCamera5",
-    "target_path": "hardware/MotCamera5",
-    "remote"      : "github-non-los",
-    "branch": "main"
-  },
-  {
     "repository": "motorola-sm6435/android_hardware_dolby",
     "target_path": "hardware/dolby",
     "remote"      : "github-non-los",
