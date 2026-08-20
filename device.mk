@@ -282,7 +282,8 @@ PRODUCT_PACKAGES += \
     LineageSettingsProviderMumba \
     SettingsResMumba \
     TelephonyResMumba \
-    ApertureResMumba
+    ApertureResMumba \
+    GoogleCameraOverlayMumba
 
 PRODUCT_PACKAGES += \
     NcmTetheringOverlay
