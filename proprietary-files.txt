@@ -162,6 +162,9 @@ vendor/etc/init/motorola.hardware.fdr.service.rc
 vendor/etc/vintf/manifest/motorola.hardware.fdr.service.xml
 vendor/lib64/motorola.hardware.fdr-V1-ndk.so
 
+# GoogleCamera
+product/priv-app/GoogleCamera/GoogleCamera.apk|76abce039262ae8b60beaa3dc76c1db8f6cfc347
+
 # Camera
 vendor/bin/hw/vendor.qti.camera.provider-service_64
 vendor/etc/init/vendor.qti.camera.provider-service_64.rc
