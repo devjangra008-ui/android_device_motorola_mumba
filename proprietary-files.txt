@@ -92,14 +92,14 @@ vendor/lib64/libaudioserviceexampleimpl.so;DISABLE_DEPS
 vendor/lib64/libbluetooth_audio_session_aidl.so:vendor/lib64/libbluetooth_audio_session_aidl_prebuilt.so;FIX_SONAME
 
 # Audio Misc
-vendor/etc/ap_gain.bin
-vendor/etc/ap_gain_mmul.bin
 vendor/etc/models/acd/event.eai
 vendor/etc/models/acd/event_nonenpu.eai
 vendor/etc/models/acd/music.eai
 vendor/etc/models/acd/music_nonenpu.eai
 vendor/etc/models/acd/speech.eai
 vendor/etc/models/acd/speech_nonenpu.eai
+vendor/etc/ap_gain.bin
+vendor/etc/ap_gain_mmul.bin
 
 # Bluetooth - from pdx257 72.1.A.2.127
 vendor/bin/hw/android.hardware.bluetooth@aidl-service-qti|26260568432049745737e7e5a4eb38d2260579d4
@@ -119,10 +119,10 @@ vendor/lib64/vendor.qti.hardware.bluetooth_sar-V1-ndk.so|50c9ea0a88b168727957fb8
 vendor/lib64/vendor.qti.hardware.bttpi-V3-ndk.so|856786a9216b9679604906cbc3875dc2f0f64660
 
 # Bluetooth (A2DP) - from pdx257 72.1.A.2.127
-vendor/lib64/btaudio_offload_if.so|005226ff201c489927125121f456321d7ed67c50
 vendor/lib64/hw/android.hardware.bluetooth.audio-impl-qti.so|f7493d5079e037f101e5b6499b0d039b71536394
 vendor/lib64/hw/android.hardware.bluetooth.audio_sw.so;DISABLE_DEPS|87a698117c392c2cc30ac012a56d25da734cc546
 vendor/lib64/hw/audio.bluetooth_qti.default.so|6f43000b9018af2facb494c601359d9f1883457c
+vendor/lib64/btaudio_offload_if.so|005226ff201c489927125121f456321d7ed67c50
 vendor/lib64/libbluetooth_audio_session_aidl_qti.so|7f768cf5d445e190e15bdb2b5250f6375b27a921
 vendor/lib64/libbluetooth_audio_session_qti.so|daf4f92df85699d34f16cac19753be91f13e6a02
 vendor/lib64/libbluetooth_audio_session_qti_2_1.so|1c2e6518d0df6fbb4698cfe9bf7fc9d701183191
@@ -144,8 +144,8 @@ vendor/etc/charger_fw_fstab.qti
 # SXF
 vendor/bin/hw/motosxf
 vendor/etc/init/motosxf.rc
-vendor/etc/motosxf_conf_profile
 vendor/etc/vintf/manifest/vendor.motorola.hardware.sxf.service.xml
+vendor/etc/motosxf_conf_profile
 vendor/lib64/libverdict.so
 vendor/lib64/motorola.hardware.sxf-V2-ndk.so
 
@@ -170,12 +170,12 @@ vendor/bin/hw/vendor.qti.camera.provider-service_64
 vendor/etc/init/vendor.qti.camera.provider-service_64.rc
 vendor/etc/vintf/manifest/com.motorola.hardware.camera.postprocess-impl.xml
 vendor/etc/vintf/manifest/vendor.qti.camera.provider.xml
-vendor/lib64/camera.device@1.0-impl.so
 vendor/lib64/camera/arcsoft_dc_calibration_u.bin
 vendor/lib64/camera/arcsoft_dc_calibration_u_2nd.bin
-vendor/lib64/com.motorola.hardware.camera.postprocess-V1-ndk.so
 vendor/lib64/hw/camera.qcom.so
 vendor/lib64/hw/com.qti.chi.override.so
+vendor/lib64/camera.device@1.0-impl.so
+vendor/lib64/com.motorola.hardware.camera.postprocess-V1-ndk.so
 vendor/lib64/libBSTHDRDETECT.so
 vendor/lib64/libBSTMultiExpoGainHDR.so
 vendor/lib64/libBSTNodeUtils.so
@@ -274,8 +274,8 @@ vendor/etc/camera/arcsoft_calibration_u_dc.bin
 vendor/etc/camera/mot_engine_config.bin
 vendor/etc/camera/vidhance.lic
 vendor/etc/camera/vidhance_calibration
-vendor/etc/tetras/portrait_repair_composite.model
 vendor/etc/tetras/super_resolution/sr_models.bin
+vendor/etc/tetras/portrait_repair_composite.model
 
 # Camera - fdconfig
 vendor/lib64/camera/fdconfigpreview.bin
@@ -489,8 +489,6 @@ vendor/app/CACertService/CACertService.apk
 vendor/app/CneApp/CneApp.apk;REQUIRED=CneApp.libvndfwk_detect_jni.qti_vendor_symlink
 vendor/app/IWlanService/IWlanService.apk
 vendor/bin/cnd
-vendor/etc/cne/mwqem.conf
-vendor/etc/cne/profileMwqem.xml
 vendor/etc/cne/wqeclient/ATT/ATT_profile1.xml
 vendor/etc/cne/wqeclient/ATT/ATT_profile2.xml
 vendor/etc/cne/wqeclient/ATT/ATT_profile3.xml
@@ -521,6 +519,8 @@ vendor/etc/cne/wqeclient/VZW/VZW_profile4.xml
 vendor/etc/cne/wqeclient/VZW/VZW_profile5.xml
 vendor/etc/cne/wqeclient/VZW/VZW_profile6.xml
 vendor/etc/cne/wqeclient/VZW/VZW_profile7.xml
+vendor/etc/cne/mwqem.conf
+vendor/etc/cne/profileMwqem.xml
 vendor/etc/default-permissions/com.qualcomm.qti.cne.xml
 vendor/etc/init/cnd.rc
 vendor/etc/sysconfig/cacert-oem-defined-uids.xml
@@ -529,7 +529,6 @@ vendor/etc/vintf/manifest/datafactoryservice-saidl.xml
 vendor/etc/vintf/manifest/mwqem-saidl.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.data.connectionaidl.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.data.iwlandata.xml
-vendor/lib64/libsoc_helper_jni.so
 vendor/lib64/libCneAppJni.so
 vendor/lib64/libWlanServiceJni.so
 vendor/lib64/libcne.so
@@ -538,28 +537,29 @@ vendor/lib64/libcneoplookup.so
 vendor/lib64/libcneqmiutils.so
 vendor/lib64/libjnihelper.so
 vendor/lib64/libshsc.so
+vendor/lib64/libsoc_helper_jni.so
 vendor/lib64/libwms.so
 vendor/lib64/libwqe.so
 vendor/lib64/libxml.so
 vendor/lib64/vendor.libmwqemiptablemgr.so
-vendor/lib64/vendor.qti.data.mwqem@1.0.so
-vendor/lib64/vendor.qti.data.slm@1.0.so
 vendor/lib64/vendor.qti.data.factoryservice-V1-ndk.so
+vendor/lib64/vendor.qti.data.mwqem@1.0.so
 vendor/lib64/vendor.qti.data.mwqemaidlservice-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.data.connection@1.0.so
-vendor/lib64/vendor.qti.hardware.data.connection@1.1.so
-vendor/lib64/vendor.qti.hardware.data.dynamicdds@1.0.so
-vendor/lib64/vendor.qti.hardware.data.dynamicdds@1.1.so
-vendor/lib64/vendor.qti.hardware.data.flow@1.0.so
-vendor/lib64/vendor.qti.hardware.data.flow@1.1.so
-vendor/lib64/vendor.qti.hardware.data.lce@1.0.so
+vendor/lib64/vendor.qti.data.slm@1.0.so
 vendor/lib64/vendor.qti.hardware.cacertaidlservice-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.data.cneaidlservice.internal.api-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.data.cneaidlservice.internal.constants-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.data.cneaidlservice.internal.server-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.data.connection@1.0.so
+vendor/lib64/vendor.qti.hardware.data.connection@1.1.so
+vendor/lib64/vendor.qti.hardware.data.dynamicdds@1.0.so
+vendor/lib64/vendor.qti.hardware.data.dynamicdds@1.1.so
 vendor/lib64/vendor.qti.hardware.data.dynamicddsaidlservice-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.data.flow@1.0.so
+vendor/lib64/vendor.qti.hardware.data.flow@1.1.so
 vendor/lib64/vendor.qti.hardware.data.flowaidlservice-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.data.iwlandata-V2-ndk.so
+vendor/lib64/vendor.qti.hardware.data.lce@1.0.so
 vendor/lib64/vendor.qti.hardware.data.lceaidlservice-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.data.qmiaidlservice-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.mwqemadapteraidlservice-V1-ndk.so
@@ -590,8 +590,8 @@ vendor/etc/vintf/manifest/vendor.qti.diag.hal.service.xml
 vendor/lib64/libdiag.so
 vendor/lib64/libdiagjni.so
 vendor/lib64/libpasrutils.so
-vendor/lib64/vendor.qti.diaghal@1.0.so;MODULE_SUFFIX=_vendor
 vendor/lib64/vendor.qti.diaghal-V1-ndk.so;MODULE_SUFFIX=_vendor
+vendor/lib64/vendor.qti.diaghal@1.0.so;MODULE_SUFFIX=_vendor
 
 # Display (HDR)
 vendor/lib64/libhdr_stub.so
@@ -692,24 +692,24 @@ vendor/bin/hw/android.hardware.biometrics.fingerprint-service-jv
 vendor/bin/hw/android.hardware.biometrics.fingerprint-service.fpc;DISABLE_DEPS
 vendor/bin/hw/fpc_ident
 vendor/bin/fpc_tee_test
-vendor/framework/com.fingerprints.extension.jar
 vendor/etc/init/android.hardware.biometrics.fingerprint-service-jv.rc
 vendor/etc/init/fingerprint-fpc.rc
 vendor/etc/vintf/manifest/manifest_IMoto_AIDL_Fingerprint.xml
-vendor/lib64/com.motorola.hardware.display.panel-V2-ndk.so
-vendor/lib64/com.motorola.hardware.display.panel@1.0.so
+vendor/framework/com.fingerprints.extension.jar
 vendor/lib64/hw/anc.hal.so
 vendor/lib64/hw/fingerprint.fpc.parrot.so
 vendor/lib64/hw/jiiov.fingerprint.jv0103.default.so
+vendor/lib64/com.motorola.hardware.display.panel-V2-ndk.so
+vendor/lib64/com.motorola.hardware.display.panel@1.0.so
 vendor/lib64/vendor.qti.hardware.fingerprint@1.0.so
 
 # HotwordEnrollment
+product/etc/permissions/privapp-permissions-hotword.xml|db7c58e204be10d6017df56429cf9842d1300dc2
+product/etc/sysconfig/hotword-hiddenapi-package-whitelist.xml|f5d1e0305c250c70a4aa5ca043a90582ddc0fe2b
 product/priv-app/HotwordEnrollmentXGoogleHEXAGON_WIDEBAND/HotwordEnrollmentXGoogleHEXAGON_WIDEBAND.apk
 product/priv-app/HotwordEnrollmentYGoogleHEXAGON_WIDEBAND/HotwordEnrollmentYGoogleHEXAGON_WIDEBAND.apk
 system_ext/etc/permissions/com.android.hotwordenrollment.common.util.xml
 system_ext/framework/com.android.hotwordenrollment.common.util.jar
-product/etc/permissions/privapp-permissions-hotword.xml|db7c58e204be10d6017df56429cf9842d1300dc2
-product/etc/sysconfig/hotword-hiddenapi-package-whitelist.xml|f5d1e0305c250c70a4aa5ca043a90582ddc0fe2b
 
 # Input
 system/usr/keylayout/gpio-keys.kl:vendor/usr/keylayout/gpio-keys.kl
@@ -792,10 +792,10 @@ vendor/bin/hw/vendor.qti.MemHal-service
 vendor/etc/init/vendor.qti.MemHal-service.rc
 vendor/etc/vintf/manifest/vendor.qti.MemHal.xml
 vendor/lib64/vendor.qti.MemHal-V1-ndk.so
-vendor/lib64/vendor.qti.memory.pasrmanager@1.0.so
-vendor/lib64/vendor.qti.memory.pasrmanager@1.1.so
 vendor/lib64/vendor.qti.hardware.iop@1.0.so
 vendor/lib64/vendor.qti.hardware.iop@2.0.so
+vendor/lib64/vendor.qti.memory.pasrmanager@1.0.so
+vendor/lib64/vendor.qti.memory.pasrmanager@1.1.so
 
 # Secure processor
 vendor/bin/hw/vendor.qti.hardware.secureprocessor
@@ -818,10 +818,10 @@ vendor/etc/init/vendor.qti.psiclient@1.0-service.rc
 
 # FM
 vendor/bin/hw/motorola.hardware.fm-service
-vendor/etc/init.qti.fm.sh
 vendor/etc/init/init.qti.fm.rc
 vendor/etc/init/motorola.hardware.fm.service.rc
 vendor/etc/vintf/manifest/motorola.hardware.fm.service.xml
+vendor/etc/init.qti.fm.sh
 vendor/lib64/hw/vendor.qti.hardware.fm-impl.so
 vendor/lib64/ftm_fm_lib.so
 vendor/lib64/motorola.hardware.fm-V1-ndk.so
@@ -834,24 +834,18 @@ vendor/etc/init/android.hardware.gatekeeper-service-qti.rc
 vendor/lib64/hw/libqtigatekeeper.so
 
 # GNSS
+vendor/bin/hw/android.hardware.gnss-aidl-service-qti
 vendor/bin/edgnss-daemon
 vendor/bin/engine-service
-vendor/bin/hw/android.hardware.gnss-aidl-service-qti
 vendor/bin/loc_launcher
 vendor/bin/lowi-server
 vendor/bin/mlid
 vendor/bin/qsap_location
 vendor/bin/xtra-daemon
 vendor/bin/xtwifi-client
-vendor/etc/apdr.conf
-vendor/etc/gnss_antenna_info.conf
 vendor/etc/init/android.hardware.gnss-aidl-service-qti.rc
 vendor/etc/init/loc-launcher.rc
 vendor/etc/init/vendor.qsap.location.rc
-vendor/etc/izat.conf
-vendor/etc/lowi.conf
-vendor/etc/sap.conf
-vendor/etc/sec_config
 vendor/etc/seccomp_policy/gnss@2.0-base.policy
 vendor/etc/seccomp_policy/gnss@2.0-edgnss-daemon.policy
 vendor/etc/seccomp_policy/gnss@2.0-qsap-location.policy
@@ -859,13 +853,18 @@ vendor/etc/seccomp_policy/gnss@2.0-xtra-daemon.policy
 vendor/etc/seccomp_policy/gnss@2.0-xtwifi-client.policy
 vendor/etc/vintf/manifest/android.hardware.gnss-aidl-service-qti.xml
 vendor/etc/vintf/manifest/vendor.qti.gnss-service.xml
+vendor/etc/apdr.conf
+vendor/etc/gnss_antenna_info.conf
+vendor/etc/izat.conf
+vendor/etc/lowi.conf
+vendor/etc/sap.conf
+vendor/etc/sec_config
 vendor/etc/xtwifi.conf
 vendor/lib64/hw/android.hardware.gnss-aidl-impl-qti.so
 vendor/lib64/libbatching.so
 vendor/lib64/libcacertclient.so
 vendor/lib64/libcdfw.so
 vendor/lib64/libcdfw_remote_api.so
-vendor/lib64/libqti-qesdk-secure.so
 vendor/lib64/libdataitems.so
 vendor/lib64/libengineplugin.so
 vendor/lib64/libgdtap.so
@@ -896,6 +895,7 @@ vendor/lib64/liblocdiagiface.so
 vendor/lib64/liblowi_client.so
 vendor/lib64/liblowi_common.so
 vendor/lib64/liblowi_wifihal.so
+vendor/lib64/libqti-qesdk-secure.so
 vendor/lib64/libslimclient.so
 vendor/lib64/libsynergy_loc_api.so
 vendor/lib64/libsys_info_cache.so
@@ -908,7 +908,6 @@ vendor/lib64/vendor.qti.gnss-service.so
 vendor/bin/hw/vendor.qti.hardware.perf2-hal-service
 vendor/bin/poweropt-service
 vendor/bin/qsap_qapeservice
-vendor/etc/powerhint.xml
 vendor/etc/init/poweropt-service.rc
 vendor/etc/init/vendor.qsap.qapeservice.rc
 vendor/etc/init/vendor.qti.hardware.perf2-hal-service.rc
@@ -942,6 +941,7 @@ vendor/etc/pwr/VideoPowerOptFeature.xml
 vendor/etc/seccomp_policy/qsap_qapeservice.policy
 vendor/etc/vintf/manifest/vendor.qti.hardware.perf2.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.power.powermodule.xml
+vendor/etc/powerhint.xml
 vendor/lib64/libaodoptfeature.so
 vendor/lib64/libapengine.so
 vendor/lib64/libappclassifier.so
@@ -949,8 +949,8 @@ vendor/lib64/libcamerapoweroptfeature.so
 vendor/lib64/libgamepoweroptfeature.so
 vendor/lib64/liblearningmodule.so
 vendor/lib64/liblightninglaunches.so
-vendor/lib64/liblmutils-ns.so
 vendor/lib64/liblmthermallistner.so
+vendor/lib64/liblmutils-ns.so
 vendor/lib64/libmemperfd.so
 vendor/lib64/libmeters-ns.so
 vendor/lib64/libmeters.so
@@ -977,10 +977,10 @@ vendor/lib64/libsilkyscrolls.so
 vendor/lib64/libskewknob.so
 vendor/lib64/libstandbyfeature.so
 vendor/lib64/libvideooptfeature.so
+vendor/lib64/motorola.hardware.power-V2-ndk.so
 vendor/lib64/vendor.qti.esepowermanager@1.0.so
 vendor/lib64/vendor.qti.hardware.perf2-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.power.powermodule-V1-ndk.so
-vendor/lib64/motorola.hardware.power-V2-ndk.so
 
 # Public libraries
 system_ext/etc/public.libraries-qti.txt
@@ -1043,11 +1043,11 @@ vendor/etc/vintf/manifest/manifest_identity_credential.xml
 vendor/lib64/libqtiidentitycredential.so
 
 # Init
+vendor/etc/init/hw/init.mmi.charge_only.rc
 vendor/etc/init/hw/init.qcom.factory.rc
 vendor/etc/init/hw/init.qti.ufs.rc
-vendor/etc/init/vendor.mmi.carrier.rc
-vendor/etc/init/hw/init.mmi.charge_only.rc
 vendor/etc/init/init.qti.media.rc
+vendor/etc/init/vendor.mmi.carrier.rc
 
 # Kernel
 vendor/etc/init/hw/init.qti.kernel.rc
@@ -1084,8 +1084,8 @@ vendor/lib64/libspukeymintutils.so
 
 # Secure element
 vendor/bin/hw/android.hardware.secure_element-service.thales
-vendor/etc/libse-gto-hal.conf
 vendor/etc/permissions/android.hardware.opengles.aep.xml
+vendor/etc/libse-gto-hal.conf
 vendor/lib64/android.hardware.secure_element.thales.libse.so
 vendor/lib64/libextra-thales.so
 vendor/lib64/libnativecospatchkernel-thales.so
@@ -1127,8 +1127,8 @@ vendor/odm/etc/permissions/sku_dne/android.hardware.se.omapi.ese.xml
 # ZUIAlarm
 vendor/bin/hw/vendor.zuialarm.hardware.alarm-service
 vendor/bin/zui_power_off_alarm
-vendor/etc/init/vendor.zuialarm.hardware.alarm-service.rc
 vendor/etc/init/init.zuipoweroffalarm.rc
+vendor/etc/init/vendor.zuialarm.hardware.alarm-service.rc
 vendor/etc/vintf/manifest/vendor.zuialarm.hardware.alarm.xml
 vendor/lib64/vendor.zuialarm.hardware.alarm-V1-ndk.so
 
@@ -1193,6 +1193,11 @@ vendor/lib64/libvideoutils.so
 vendor/lib64/qti.video.utils.videobufferlayout.so
 
 # Media Configs
+vendor/etc/media_parrot_v0/video_system_specs.json
+vendor/etc/media_parrot_v1/video_system_specs.json
+vendor/etc/media_parrot_v2/video_system_specs.json
+vendor/etc/media_parrot_v3/video_system_specs.json
+vendor/etc/media_ravelin/video_system_specs.json
 vendor/etc/media_codecs.xml
 vendor/etc/media_codecs_google_audio.xml
 vendor/etc/media_codecs_google_c2.xml
@@ -1213,10 +1218,6 @@ vendor/etc/media_codecs_performance_parrot_v3.xml
 vendor/etc/media_codecs_performance_ravelin.xml
 vendor/etc/media_codecs_ravelin.xml
 vendor/etc/media_codecs_vendor_audio.xml
-vendor/etc/media_parrot_v0/video_system_specs.json
-vendor/etc/media_parrot_v1/video_system_specs.json
-vendor/etc/media_parrot_v2/video_system_specs.json
-vendor/etc/media_parrot_v3/video_system_specs.json
 vendor/etc/media_profiles.xml
 vendor/etc/media_profiles_V1_0.xml
 vendor/etc/media_profiles_parrot_v0.xml
@@ -1224,7 +1225,6 @@ vendor/etc/media_profiles_parrot_v1.xml
 vendor/etc/media_profiles_parrot_v2.xml
 vendor/etc/media_profiles_parrot_v3.xml
 vendor/etc/media_profiles_ravelin.xml
-vendor/etc/media_ravelin/video_system_specs.json
 
 # Media firmware
 vendor/firmware/venus.mbn
@@ -1345,8 +1345,8 @@ vendor/lib64/vendor.qti.qesdhal@1.1.so
 vendor/lib64/vendor.qti.qesdhal@1.2.so
 vendor/lib64/vendor.qti.qesdhal@1.3.so
 vendor/lib64/vendor.qti.qesdhalaidl-V2-ndk.so
-vendor/lib64/vendor.qti.qesdsys-V4-ndk.so
 vendor/lib64/vendor.qti.qesdsys-V3-ndk.so
+vendor/lib64/vendor.qti.qesdsys-V4-ndk.so
 vendor/lib64/vendor.qti.snapdragonServices-V1-ndk.so
 vendor/lib64/vendor.qti.snapdragonServices.qape-V1-ndk.so
 
@@ -1364,8 +1364,8 @@ vendor/bin/qrtr-ns
 vendor/etc/init/qmipriod.debug.rc
 vendor/etc/init/qmipriod.rc
 vendor/etc/init/vendor.qti.smp2p.rc
-vendor/etc/seccomp_policy/qti-systemd.policy
 vendor/etc/seccomp_policy/atfwd@2.0.policy
+vendor/etc/seccomp_policy/qti-systemd.policy
 vendor/lib64/libidl.so
 vendor/lib64/libmdmcutback.so
 vendor/lib64/libmdmdetect.so
@@ -1391,10 +1391,10 @@ vendor/lib64/libsmemlog.so
 # QSEECOM
 vendor/bin/hw/vendor.qti.hardware.qseecom@1.0-service
 vendor/bin/qseecomd
-vendor/etc/gpfspath_oem_config.xml
 vendor/etc/init/qseecomd.rc
 vendor/etc/init/vendor.qti.hardware.qseecom@1.0-service.rc
 vendor/etc/vintf/manifest/vendor.qti.hardware.qseecom@1.0-service.xml
+vendor/etc/gpfspath_oem_config.xml
 vendor/lib64/hw/vendor.qti.hardware.qseecom@1.0-impl.so
 vendor/lib64/libGPreqcancel.so
 vendor/lib64/libGPreqcancel_svc.so
@@ -1408,8 +1408,8 @@ vendor/lib64/libqwes.so
 vendor/lib64/libseclog.so
 vendor/lib64/libspl.so
 vendor/lib64/libssd.so
-vendor/lib64/vendor.qti.hardware.qseecom@1.0.so
 vendor/lib64/vendor.qti.hardware.qseecom-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.qseecom@1.0.so
 
 # QSPA
 system_ext/etc/init/qspa_system.rc
@@ -1474,9 +1474,9 @@ system_ext/priv-app/QtiTelephony/QtiTelephony.apk;REQUIRED=QtiTelephonyCompat
 system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk
 
 # RIL
+vendor/bin/hw/qcrilNrd
 vendor/bin/adpl
 vendor/bin/embmsslServer
-vendor/bin/hw/qcrilNrd
 vendor/bin/init.qcrild.sh
 vendor/bin/ks
 vendor/bin/nicmd
@@ -1494,9 +1494,9 @@ vendor/bin/vendor.qti.syshealthmon-service
 vendor/etc/data/dsi_config.xml
 vendor/etc/data/nicm_config.xml
 vendor/etc/data/tlpd_oem_config.xml
+vendor/etc/init/hw/init.mmi.services.override.rc
 vendor/etc/init/dataadpl.rc
 vendor/etc/init/dataqti.rc
-vendor/etc/init/hw/init.mmi.services.override.rc
 vendor/etc/init/init.embmssl_server.rc
 vendor/etc/init/nicmd.rc
 vendor/etc/init/port-bridge.rc
@@ -1526,7 +1526,6 @@ vendor/etc/qcril_database/upgrade/other/0015_version_add_iccid_clir_pref_table.s
 vendor/etc/seccomp_policy/qcrilnr@2.0.policy
 vendor/etc/seccomp_policy/qms.policy
 vendor/etc/seccomp_policy/syshealthmon.policy
-vendor/etc/telephony_packages.xml
 vendor/etc/vintf/manifest/android.hardware.radio.config.xml
 vendor/etc/vintf/manifest/android.hardware.radio.data.xml
 vendor/etc/vintf/manifest/android.hardware.radio.messaging.xml
@@ -1547,6 +1546,15 @@ vendor/etc/vintf/manifest/vendor.qti.hardware.radio.am.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.radio.lpa.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.radio.qtiradioconfig.xml
 vendor/etc/vintf/manifest/vendor.qti.syshealthmon-service.xml
+vendor/etc/telephony_packages.xml
+vendor/lib64/com.qualcomm.qti.imscmservice@1.0.so
+vendor/lib64/com.qualcomm.qti.imscmservice@2.0.so
+vendor/lib64/com.qualcomm.qti.imscmservice@2.1.so
+vendor/lib64/com.qualcomm.qti.imscmservice@2.2.so
+vendor/lib64/com.qualcomm.qti.uceservice@2.0.so
+vendor/lib64/com.qualcomm.qti.uceservice@2.1.so
+vendor/lib64/com.qualcomm.qti.uceservice@2.2.so
+vendor/lib64/com.qualcomm.qti.uceservice@2.3.so
 vendor/lib64/deviceInfoServiceModuleNr.so
 vendor/lib64/libATFWD.so
 vendor/lib64/libQtiRilLoadable.so
@@ -1566,7 +1574,6 @@ vendor/lib64/libnicm_netlink.so
 vendor/lib64/libnicm_recovery.so
 vendor/lib64/libnicm_utils.so
 vendor/lib64/libnicm_vh.so
-vendor/lib64/libril.so
 vendor/lib64/libpdmapper.so
 vendor/lib64/libpdnotifier.so
 vendor/lib64/libqcmaputils.so
@@ -1592,6 +1599,7 @@ vendor/lib64/libril-db.so
 vendor/lib64/libril-legacy.so
 vendor/lib64/libril-qc-ltedirectdisc.so
 vendor/lib64/libril-qc-radioconfig.so
+vendor/lib64/libril.so
 vendor/lib64/librilqmimiscservices.so
 vendor/lib64/libsystem_health_mon2.so
 vendor/lib64/libtlpd.so
@@ -1620,22 +1628,16 @@ vendor/lib64/qcrild_libqcrilnrutils.so
 vendor/lib64/qtiPeripheralMgr.so
 vendor/lib64/qtiril-utils.so
 vendor/lib64/qtiwakelock.so
-vendor/lib64/com.qualcomm.qti.imscmservice@1.0.so
-vendor/lib64/com.qualcomm.qti.imscmservice@2.0.so
-vendor/lib64/com.qualcomm.qti.imscmservice@2.1.so
-vendor/lib64/com.qualcomm.qti.imscmservice@2.2.so
-vendor/lib64/com.qualcomm.qti.uceservice@2.0.so
-vendor/lib64/com.qualcomm.qti.uceservice@2.1.so
-vendor/lib64/com.qualcomm.qti.uceservice@2.2.so
-vendor/lib64/com.qualcomm.qti.uceservice@2.3.so
-vendor/lib64/vendor.qti.ims.callcapability@1.0.so
-vendor/lib64/vendor.qti.ims.callinfo@1.0.so
-vendor/lib64/vendor.qti.ims.rcsconfig@1.0.so
-vendor/lib64/vendor.qti.ims.rcsconfig@1.1.so
-vendor/lib64/vendor.qti.ims.rcsconfig@2.0.so
-vendor/lib64/vendor.qti.ims.rcsconfig@2.1.so
+vendor/lib64/vendor.qti.hardware.data.connectionaidl-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.data.connectionfactory-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.data.dataactivity-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.data.ka-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.embmsslaidl-V2-ndk.so
+vendor/lib64/vendor.qti.hardware.radio.am-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.radio.am@1.0.so
 vendor/lib64/vendor.qti.hardware.radio.atcmdfwd@1.0.so
+vendor/lib64/vendor.qti.hardware.radio.atfwd-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.radio.common-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.radio.ims@1.0.so
 vendor/lib64/vendor.qti.hardware.radio.ims@1.1.so
 vendor/lib64/vendor.qti.hardware.radio.ims@1.2.so
@@ -1645,10 +1647,14 @@ vendor/lib64/vendor.qti.hardware.radio.ims@1.5.so
 vendor/lib64/vendor.qti.hardware.radio.ims@1.6.so
 vendor/lib64/vendor.qti.hardware.radio.ims@1.7.so
 vendor/lib64/vendor.qti.hardware.radio.ims@1.8.so
+vendor/lib64/vendor.qti.hardware.radio.internal.deviceinfo-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.radio.lpa-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.radio.lpa@1.0.so
 vendor/lib64/vendor.qti.hardware.radio.lpa@1.1.so
 vendor/lib64/vendor.qti.hardware.radio.lpa@1.2.so
+vendor/lib64/vendor.qti.hardware.radio.qcrilhook-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.radio.qcrilhook@1.0.so
+vendor/lib64/vendor.qti.hardware.radio.qtiradio-V16-ndk.so
 vendor/lib64/vendor.qti.hardware.radio.qtiradio@1.0.so
 vendor/lib64/vendor.qti.hardware.radio.qtiradio@2.0.so
 vendor/lib64/vendor.qti.hardware.radio.qtiradio@2.1.so
@@ -1657,25 +1663,19 @@ vendor/lib64/vendor.qti.hardware.radio.qtiradio@2.3.so
 vendor/lib64/vendor.qti.hardware.radio.qtiradio@2.4.so
 vendor/lib64/vendor.qti.hardware.radio.qtiradio@2.5.so
 vendor/lib64/vendor.qti.hardware.radio.qtiradio@2.6.so
+vendor/lib64/vendor.qti.hardware.radio.qtiradioconfig-V6-ndk.so
 vendor/lib64/vendor.qti.hardware.radio.uim@1.0.so
 vendor/lib64/vendor.qti.hardware.radio.uim@1.1.so
 vendor/lib64/vendor.qti.hardware.radio.uim@1.2.so
 vendor/lib64/vendor.qti.hardware.radio.uim_remote_client@1.0.so
 vendor/lib64/vendor.qti.hardware.radio.uim_remote_client@1.1.so
 vendor/lib64/vendor.qti.hardware.radio.uim_remote_client@1.2.so
-vendor/lib64/vendor.qti.hardware.data.connectionaidl-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.data.connectionfactory-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.data.dataactivity-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.data.ka-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.embmsslaidl-V2-ndk.so
-vendor/lib64/vendor.qti.hardware.radio.am-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.radio.atfwd-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.radio.common-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.radio.internal.deviceinfo-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.radio.lpa-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.radio.qcrilhook-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.radio.qtiradio-V16-ndk.so
-vendor/lib64/vendor.qti.hardware.radio.qtiradioconfig-V6-ndk.so
+vendor/lib64/vendor.qti.ims.callcapability@1.0.so
+vendor/lib64/vendor.qti.ims.callinfo@1.0.so
+vendor/lib64/vendor.qti.ims.rcsconfig@1.0.so
+vendor/lib64/vendor.qti.ims.rcsconfig@1.1.so
+vendor/lib64/vendor.qti.ims.rcsconfig@2.0.so
+vendor/lib64/vendor.qti.ims.rcsconfig@2.1.so
 vendor/lib64/vendor.qti.syshealthmon-V1-ndk.so
 
 # RIL - IMS (Motorola)
@@ -1851,8 +1851,8 @@ vendor/lib64/libscveObjectTracker_stub.so
 vendor/bin/hw/vendor.qti.hardware.soter-service
 vendor/etc/init/vendor.qti.hardware.soter-service.rc
 vendor/etc/vintf/manifest/vendor.qti.hardware.soter-service.xml
-vendor/lib64/libsotertool.so
 vendor/lib64/hw/vendor.qti.hardware.soter-impl.so
+vendor/lib64/libsotertool.so
 vendor/lib64/vendor.qti.hardware.soter-V1-ndk.so
 
 # Synx
@@ -1924,8 +1924,8 @@ vendor/lib64/libtrustedapploader.so
 # Wi-Fi
 vendor/bin/cnss-daemon
 vendor/etc/init/init.vendor.wlan.rc
-vendor/etc/wifi/vendor_cmd.xml
 vendor/etc/wifi/adrastea/WCNSS_mot_cfg.ini
+vendor/etc/wifi/vendor_cmd.xml
 
 # Vibrator
 vendor/lib64/vendor.qti.hardware.vibratorCL.impl.so
@@ -1970,7 +1970,6 @@ vendor/bin/tsa_hdcp_service
 vendor/bin/wfdhdcphalservice
 vendor/bin/wfdvndservice
 vendor/bin/wifidisplayhalservice
-vendor/etc/ArmHDCP_QTI_Android.cfg
 vendor/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc
 vendor/etc/init/com.qualcomm.qti.wifidisplayhal@1.0-service.rc
 vendor/etc/init/vendor.tsa.hdcp-IHDCPInterface.rc
@@ -1978,6 +1977,7 @@ vendor/etc/init/wfdvndservice.rc
 vendor/etc/seccomp_policy/wfdhdcphalservice.policy
 vendor/etc/seccomp_policy/wfdvndservice.policy
 vendor/etc/seccomp_policy/wifidisplayhalservice.policy
+vendor/etc/ArmHDCP_QTI_Android.cfg
 vendor/etc/wfd.hdcp.bin
 vendor/etc/wfdconfig.xml
 vendor/lib64/aidl_hdcp_interface-V1-ndk.so
