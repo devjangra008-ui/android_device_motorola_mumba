@@ -29,7 +29,7 @@ clone_if_missing() {
 }
 
 # Repo
-clone_if_missing "https://github.com/parmodjiris-source/android_device_motorola_mumba.git" "17" "device/motorola/mumba"
+clone_if_missing "https://github.com/parmodjiris-source/android_device_motorola_mumba.git" "evo" "device/motorola/mumba"
 clone_if_missing "https://github.com/parmodjiris-source/android_device_motorola_mumba-kernel.git" "17" "device/motorola/mumba-kernel"
 clone_if_missing "https://github.com/parmodjiris-source/proprietary_vendor_motorola_mumba" "17" "vendor/motorola/mumba"
 clone_if_missing "https://github.com/LineageOS/android_hardware_motorola" "" "hardware/motorola"

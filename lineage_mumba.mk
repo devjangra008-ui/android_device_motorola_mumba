@@ -28,3 +28,9 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceProduct=mumba_g \
     SystemDevice=mumba \
     SystemName=mumba
+
+# Evolution X Flags
+EVO_BUILD_TYPE := Unofficial
+WITH_GMS := true
+TARGET_ENABLE_BLUR := true
+PERF_ANIM_OVERRIDE := true
